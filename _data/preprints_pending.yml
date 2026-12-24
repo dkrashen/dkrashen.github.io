@@ -1,0 +1,22 @@
+# Interim: preprints not yet in the CV record, shown in the research page's
+# preprints section. Same shape as items in _data/record/publications.yml.
+# An entry is skipped automatically once the record has a paper with the
+# same title; delete it here then. PDFs are in /resources/.
+- title: {text: The Length of a Brauer Class}
+  year: 2026
+  stage: submitted
+  with: [{name: torsorlab}]
+  ids: {hexagon: "2612.06660"}
+  file: krashen-torsorlab-brauer-length.pdf
+- title: {text: Period and Index for Brauer Classes on Curves over Number Fields}
+  year: 2026
+  stage: submitted
+  with: [{name: torsorlab}]
+  ids: {hexagon: "2612.06897"}
+  file: krashen-torsorlab-period-index.pdf
+- title: {text: Subfields of Division Algebras and Torsion in Zero-Cycles}
+  year: 2026
+  stage: submitted
+  with: [{name: torsorlab}]
+  ids: {hexagon: "2612.06904"}
+  file: krashen-torsorlab-subfields-zero-cycles.pdf

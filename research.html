@@ -22,6 +22,7 @@ katex: true
 {% for sec in site.data.record.publications.sections %}
 <h2>{% if sec.key == "preprints" %}preprints{% else %}publications{% endif %}</h2>
 <ul class="entries">
+{% if sec.key == "preprints" %}{% assign record_titles = sec.items | map: "title" | map: "text" %}{% for p in site.data.preprints_pending %}{% unless record_titles contains p.title.text %}{% include paper-record.html p=p %}{% endunless %}{% endfor %}{% endif %}
 {% for p in sec.items %}{% include paper-record.html p=p %}{% endfor %}
 </ul>
 {% endfor %}
